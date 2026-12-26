@@ -3,7 +3,7 @@ module github.com/bvdwalt/spotter
 go 1.26.0
 
 require (
-	github.com/coder/websocket v1.8.16
+	github.com/coder/websocket v1.8.17
 	github.com/go-chi/chi/v5 v5.5.0
 	modernc.org/sqlite v1.64.0
 )
